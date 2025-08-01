@@ -1,0 +1,13 @@
+{
+    "name": "onvi/pkg-dummy",
+    "description": "Dummy Package",
+    "keywords": [
+        "dummy"
+    ],
+    "homepage": "https://github.com/onvidev/pkg-dummy",
+    "authors": [
+        {
+            "name": "Dev"
+        }
+    ]
+}
